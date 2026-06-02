@@ -1,0 +1,2 @@
+# traditional-archery-craft-minutes
+传统弓箭制作工艺传承会议弓道纪要全栈系统——前端提供角弓拆解图与木材纹理库，后端处理手艺人交流，librosa保留木工坊环境声底，Whisper转写胎角比例训弓技巧等口传知识，pyannote标记不同流派匠人，OpenAI形成图文并茂的工艺档案
